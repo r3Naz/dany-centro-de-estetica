@@ -28,7 +28,7 @@ if(f){
    if(f.hora.value)l.push("Altura do dia: "+f.hora.value.toLowerCase())}
   if(f.msg.value.trim())l.push(f.msg.value.trim());
   var u="https://wa.me/351915402581?text="+encodeURIComponent(l.join("\n"));
-  q(".ok",f).textContent="Se o WhatsApp não abriu, liga 915 402 581.";
+  q(".ok",f).textContent="Se o WhatsApp não abriu, liga 915\u00a0402\u00a0581.";
   var w=window.open(u,"_blank");if(w)w.opener=null;else location.href=u;
  });
 }
